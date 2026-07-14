@@ -106,7 +106,10 @@
         border: 2px;
         cursor: pointer;
     }
-    .info__type--item--first {
+    .info__type--item--first,
+    .info__type--item--fourth,
+    .info__type--item--fifth,
+    .info__type--item--sixth, {
         display: none;
     }
 
@@ -309,6 +312,8 @@
         padding-bottom: 30px;
     }
 }
+
+
 
 
 
